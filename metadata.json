@@ -1,0 +1,7 @@
+{
+  "name": "Serenity Pulse",
+  "description": "An AI-powered emotional wellness therapist that helps you transition from sadness to joy using voice and text conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
